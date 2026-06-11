@@ -1,0 +1,16 @@
+[
+  {
+    "brand": "Xotic",
+    "model": "SP Compressor",
+    "power": {
+      "voltage_v": 9,
+      "current_ma": 5,
+      "polarity": "center-negative",
+      "connector": "2.1mm barrel",
+      "ac_or_dc": "DC",
+      "isolated_recommended": false
+    },
+    "notes": "9VDC/5mA per Xotic. Internally supports up to 18V (via Xotic Voltage Doubler) for more headroom; Stinkfoot's 18V figure reflects that max, not the requirement.",
+    "source_url": "https://xotic.us/effects/sp-compressor/"
+  }
+]
